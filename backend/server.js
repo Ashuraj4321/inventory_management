@@ -14,6 +14,7 @@ connectDB();
 const allowedOrigins = [
   'http://localhost:5173', // Default Vite local development port
   'http://localhost:3000', // Alternative fallback local port
+  'https://inventory-management-1-enuo.onrender.com',
 ];
 
 // If FRONTEND_URL is set in environment variables, add it to the allowed list
